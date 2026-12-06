@@ -3,6 +3,14 @@ cohorts:
     title: "First HEART-GeN Summer Scholar Cohort"
     start_date: "May 26, 2026"
     announcement_url: "/community/2026/05/26/heart-gen-summer-scholar-first-cohort.html"
+    research_theme: "Sex, Ancestry, and Aging in the Brain"
+    research_summary: >-
+      Black women experience a disproportionate burden of Alzheimer's disease
+      and related dementias (AD/ADRD). The inaugural cohort investigated this
+      health disparity by studying how genetic effects on gene expression
+      differ by sex, genetic ancestry, and age in postmortem brain tissue from
+      Black American donors, with the goal of prioritizing candidate genes and
+      regulatory mechanisms relevant to AD/ADRD vulnerability.
     scholars:
       - name: Nia Terry
         track: Upperclassmen Scholar
