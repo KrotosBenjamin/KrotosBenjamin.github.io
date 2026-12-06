@@ -80,8 +80,8 @@ document what you find.
 - **Format:** In-person
 - **Stipend:** $4,000 for Underclassmen Scholars and $7,000 for Upperclassmen
   Scholars (fixed, for the 10-week program)
-- **Housing:** Summer housing in Chicago is provided. We will share housing
-  details before you decide whether to accept an offer.
+- **Housing:** Summer housing in Chicago is provided. Housing details will be
+  shared with scholars once the cohort is confirmed.
 
 ## What Scholars Do
 
