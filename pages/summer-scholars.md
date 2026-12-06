@@ -177,8 +177,9 @@ We especially encourage applications from students who have had limited access
 to research and from groups historically underrepresented in genomics,
 neuroscience, and computational biology.
 
-Questions? Contact Dr. Allister Suarez at
-[allister.suarez@northwestern.edu](mailto:allister.suarez@northwestern.edu).
+Questions? Email
+[allister.suarez@northwestern.edu](mailto:allister.suarez@northwestern.edu?subject=HEART-GeN%20Summer%20Scholar%20Application)
+with subject line: **HEART-GeN Summer Scholar Application**
 
 ## Cohort Archive
 

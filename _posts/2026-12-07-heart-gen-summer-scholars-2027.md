@@ -54,6 +54,9 @@ linkedin_caption: >-
 
   📝 Program details and eligibility: {url}
 
+  ❓ Questions? Email allister.suarez@northwestern.edu with subject line:
+  HEART-GeN Summer Scholar Application
+
   Please share with students, advisors, and programs who might be interested!
 
   #SummerResearch #UndergraduateResearch #ComputationalBiology #Genomics
@@ -176,5 +179,6 @@ neuroscience, and computational biology.
 
 Full program details, eligibility, and the cohort archive are on the
 [HEART-GeN Summer Scholars page]({{ "/summer-scholars/" | relative_url }}).
-Questions? Contact Dr. Allister Suarez at
-[allister.suarez@northwestern.edu](mailto:allister.suarez@northwestern.edu).
+Questions? Email
+[allister.suarez@northwestern.edu](mailto:allister.suarez@northwestern.edu?subject=HEART-GeN%20Summer%20Scholar%20Application)
+with subject line: **HEART-GeN Summer Scholar Application**
