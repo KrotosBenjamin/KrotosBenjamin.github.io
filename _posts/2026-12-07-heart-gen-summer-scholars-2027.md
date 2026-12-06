@@ -8,59 +8,62 @@ image: /assets/images/summer-scholars-2027-flyer.jpg
 linkedin_caption: >-
   📣 Applications are open for the 2027 HEART-GeN Summer Scholars!
 
-  How can we tell whether a computer model has learned something meaningful
-  about biology?
+  How do differences in our DNA shape brain and cardiovascular health, and how
+  can artificial intelligence help us understand these differences?
 
-  This summer, a new cohort of undergraduate scholars will join the HEART-GeN
-  Lab at Northwestern University Feinberg School of Medicine for ten weeks of
-  paid, full-time, in-person research in Chicago (June 1–August 6, 2027).
+  Join the HEART-GeN Lab at Northwestern University Feinberg School of Medicine
+  for a 10-week, paid summer research experience in Chicago.
+
+  📅 June 1–August 6, 2027
+
+  💰 $4,000–$7,000 stipend
+
+  🏠 Summer housing provided
+
+  📍 Chicago, Illinois | Full-time, in person
 
   🧬 2027 Research Theme: Decoding the Genetics of Brain and Cardiovascular
   Health Using AI
 
-  Our shared research question: How does genetic variation influence the
-  abundance and diversity of RNA across different cell types, and how can
-  artificial intelligence help us understand these regulatory mechanisms?
-
-  Working together, scholars will explore biological datasets, evaluate AI
-  predictions, and test how reliable computational approaches are for
-  understanding gene regulation, with applications in neuroscience and
+  Scholars will work collaboratively to investigate how genetic variation
+  influences gene regulation across different cell types, using genomics,
+  computational biology, and AI, with applications in neuroscience and
   cardiovascular biology.
 
-  🎓 Two tracks
+  🎓 Two Research Tracks
 
-  Underclassmen Scholars ($4,000 stipend): incoming first-year students and
-  rising sophomores. No research or coding experience required.
+  • Underclassmen Scholars ($4,000): Incoming first-year students and rising
+  sophomores. No prior research or coding experience required.
 
-  Upperclassmen Scholars ($7,000 stipend): rising juniors and seniors with at
-  least one academic year of research experience in any field.
+  • Upperclassmen Scholars ($7,000): Rising juniors and seniors with at least
+  one academic year of research experience in any field.
 
-  🔬 What scholars do
+  🔬 What You'll Gain
 
-  Scholars learn to analyze genomic data in R or Python, test predictions
-  against data, keep a reproducible research notebook, lead journal club
-  discussions, and meet weekly with me. Each scholar finishes the summer with a
-  written report, an oral presentation, and a draft conference abstract.
+  • Hands-on training in genomics, computational biology, and AI
 
-  Housing is provided.
+  • Programming experience in R or Python
+
+  • Research mentorship and professional development
+
+  • Experience in reproducible research and scientific communication
+
+  • A written research report, oral presentation, and draft conference abstract
 
   We especially encourage applications from students who have had limited
-  access to research and from groups historically underrepresented in
-  genomics, neuroscience, and computational biology.
+  access to research opportunities and from groups historically
+  underrepresented in genomics, neuroscience, and computational biology.
 
-  🗓️ Apply by Friday, January 29, 2027, at 11:59 p.m. Central.
+  🗓️ Application deadline: January 29, 2027, at 11:59 p.m. Central
 
-  👉 Apply: https://forms.gle/Ezgwzdjh8j1SVxyVA
+  🔗 Program details, eligibility, and application:
+  https://krotosbenjamin.github.io/summer-scholars/
 
-  📝 Program details and eligibility: {url}
+  Please share with students, educators, advisors, and programs interested in
+  supporting the next generation of scientists!
 
-  ❓ Questions? Email allister.suarez@northwestern.edu with subject line:
-  HEART-GeN Summer Scholar Application
-
-  Please share with students, advisors, and programs who might be interested!
-
-  #SummerResearch #UndergraduateResearch #ComputationalBiology #Genomics
-  #Neuroscience #CardiovascularResearch #AIinBiology
+  #UndergraduateResearch #SummerResearch #Genomics #ComputationalBiology
+  #Neuroscience #CardiovascularResearch #AIinBiology #STEMEducation
 categories: [opportunities]
 tags: [summer scholars, undergraduate research, computational biology, genomics, artificial intelligence, neuroscience, cardiovascular biology, gene regulation]
 author: HEART-GeN Lab
@@ -68,16 +71,19 @@ toc: true
 excerpt_separator: <!--more-->
 ---
 
-**Applications are now open for the 2027 HEART-GeN Summer Scholars.** How can
-we tell whether a computer model has learned something meaningful about
-biology? Spend ten weeks with **Dr. Kynon J. M. Benjamin** and the HEART-GeN Lab
-at Northwestern University Feinberg School of Medicine in Chicago, working with
-a cohort of fellow scholars on a shared research question.
+**Applications are now open for the 2027 HEART-GeN Summer Scholars!** How do
+differences in our DNA shape brain and cardiovascular health, and how can
+artificial intelligence help us understand these differences? Join the
+HEART-GeN Lab at Northwestern University Feinberg School of Medicine for a
+10-week, paid summer research experience in Chicago.
 
 <!--more-->
 
 - **Program dates:** June 1–August 6, 2027
-- **Format:** Paid, full-time (normally 40 hours per week), in person on
+- **Stipend:** $4,000 (Underclassmen Scholars) or $7,000 (Upperclassmen
+  Scholars)
+- **Housing:** Summer housing provided
+- **Format:** Full-time (normally 40 hours per week), in person on
   Northwestern's Chicago medical campus
 - **Application deadline:** Friday, January 29, 2027, at 11:59 p.m. Central
 - **Apply:** [Apply for the 2027 cohort](https://forms.gle/Ezgwzdjh8j1SVxyVA)
