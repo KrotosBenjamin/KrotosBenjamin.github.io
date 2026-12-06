@@ -177,8 +177,8 @@ We especially encourage applications from students who have had limited access
 to research and from groups historically underrepresented in genomics,
 neuroscience, and computational biology.
 
-Questions? Email Dr. Benjamin at
-[kynon.benjamin@northwestern.edu](mailto:kynon.benjamin@northwestern.edu).
+Questions? Contact Dr. Allister Suarez at
+[allister.suarez@northwestern.edu](mailto:allister.suarez@northwestern.edu).
 
 ## Cohort Archive
 

@@ -79,7 +79,7 @@ a cohort of fellow scholars on a shared research question.
 - **Application deadline:** Friday, January 29, 2027, at 11:59 p.m. Central
 - **Apply:** [Apply for the 2027 cohort](https://forms.gle/Ezgwzdjh8j1SVxyVA)
 
-![HEART-GeN Summer Scholars 2027 flyer: paid summer research in Chicago, June 1 to August 6, 2027, with Underclassmen and Upperclassmen tracks. Apply by January 29, 2027.]({{ site.url }}/assets/images/summer-scholars-2027-flyer.jpg)
+![HEART-GeN Summer Scholars 2027 flyer: paid summer research in Chicago, June 1 to August 6, 2027, with a $4,000 Underclassmen track and a $7,000 Upperclassmen track. Apply by January 29, 2027.]({{ site.url }}/assets/images/summer-scholars-2027-flyer.jpg)
 
 ## 2027 Research Theme: Decoding the Genetics of Brain and Cardiovascular Health Using AI
 
@@ -176,5 +176,5 @@ neuroscience, and computational biology.
 
 Full program details, eligibility, and the cohort archive are on the
 [HEART-GeN Summer Scholars page]({{ "/summer-scholars/" | relative_url }}).
-Questions? Email Dr. Benjamin at
-[kynon.benjamin@northwestern.edu](mailto:kynon.benjamin@northwestern.edu).
+Questions? Contact Dr. Allister Suarez at
+[allister.suarez@northwestern.edu](mailto:allister.suarez@northwestern.edu).
