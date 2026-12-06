@@ -57,7 +57,7 @@ linkedin_caption: >-
   🗓️ Application deadline: January 29, 2027, at 11:59 p.m. Central
 
   🔗 Program details, eligibility, and application:
-  https://krotosbenjamin.github.io/summer-scholars/
+  {url}
 
   Please share with students, educators, advisors, and programs interested in
   supporting the next generation of scientists!
