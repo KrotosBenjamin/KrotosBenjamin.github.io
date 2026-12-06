@@ -148,8 +148,7 @@ Both tracks are paid, with a fixed stipend for the 10-week program:
 - **Underclassmen Scholars:** $4,000
 - **Upperclassmen Scholars:** $7,000
 
-Summer housing in Chicago is provided. Housing details will be shared with
-scholars once the cohort is confirmed.
+Summer housing in Chicago is provided.
 
 ## How to Apply
 
