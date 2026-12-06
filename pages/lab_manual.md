@@ -184,6 +184,24 @@ To support effective communication and healthy work-life integration:
 -   Set working-hour notifications. Configure Slack so that messages outside
     your working hours do not disturb you, unless you choose to check them.
 
+## Who to Ask First
+
+For administrative questions, start with **Valentine Gilson** before
+contacting Dr. Benjamin or the department. This includes:
+
+-   HR, onboarding, and payroll (appointments, hiring paperwork, benefits,
+    and departmental or university onboarding)
+-   Purchasing and reimbursements
+-   Conference travel and registration
+-   Room booking and facilities (access-restricted rooms and building access)
+
+For coding or HPC questions (Quest, Bridges-2, SLURM), **Alexis Bennett** or
+**Valentine Gilson** can be an initial resource. Follow the [guidelines for
+asking coding-related help](#how-to-ask-for-coding-related-help) so they
+have what they need to help you.
+
+If your question is still unresolved, bring it to Dr. Benjamin.
+
 ## Booking Shared Meeting Space
 
 The HEART-GeN Lab relies on shared conference rooms and meeting spaces across
@@ -204,7 +222,7 @@ At Northwestern FSM, meeting spaces can be reserved through:
   Some rooms require approval from departmental administrators (e.g., rooms
   owned by the Department of Preventive Medicine, Neuroscience, or C2).
   If you receive an “approval required” response, forward the request to
-  Dr. Benjamin or the appropriate administrative contact.
+  Valentine Gilson.
 
 * **SQBRC / Center-Specific Spaces**
   Certain specialized rooms (e.g., classrooms, event spaces) are managed by
@@ -247,12 +265,12 @@ If hybrid attendance is expected:
 If you cannot locate an appropriate room or something is unclear:
 
 * Ask in the **#general** Slack channel.
-* Contact **Rachel Rodriguez** about access-restricted rooms.
-* Ask Dr. Benjamin for help if:
+* Contact **Valentine Gilson** about access-restricted rooms, or if:
 
   * You need a larger room (>12 people)
   * You require recurring reservations
   * The booking system denies access
+* If Valentine cannot resolve it, ask Dr. Benjamin.
 
 ### Best Practices
 
@@ -293,8 +311,9 @@ strong foundation takes time and that everyone learns at a different pace.
 
 ### HR information
 
--   Department/University: Rachel Rodriguez will guide you through departmental
-    and university onboarding.
+-   Department/University: Valentine Gilson will guide you through departmental
+    and university onboarding and is your first contact for HR and payroll
+    questions.
 -   Lab-specific: You will receive several emails from either Dr. Benjamin
     or the lab manager inviting you to Slack and GitHub.
 
@@ -721,6 +740,9 @@ VS Code reloads, open the Command Palette and select **R: Create R terminal**.
 -   [General Guides](https://sites.northwestern.edu/researchcomputing/resource-guides/resource-guide-r/)
 
 ### HPC cluster environment: QUEST
+
+For help with Quest, Bridges-2, or SLURM, Alexis Bennett or Valentine Gilson
+can be an initial resource.
 
 -   [QUEST](https://www.it.northwestern.edu/departments/it-services-support/research/computing/quest/)
     -    [General Access](https://www.it.northwestern.edu/departments/it-services-support/research/computing/quest/general-access-allocation-types.html)
@@ -1319,6 +1341,9 @@ resources. Therefore, it is important that team members identify
 conferences at their annual performance review to plan accordingly. Dr.
 Benjamin encourages attending local conferences annually as part of
 scientific communication training.
+
+For travel booking, conference registration, and reimbursement, start with
+Valentine Gilson.
 
 1.  Local
 
@@ -1972,7 +1997,9 @@ navigate disagreements and build a more cohesive and productive team.
 
 ## How to Ask for Coding-Related Help
 
-In general, please follow the [Bioconductor composing
+Within the lab, Alexis Bennett or Valentine Gilson can be an initial
+resource for coding and HPC questions. In general, please follow the
+[Bioconductor composing
 guidelines](http://bioconductor.org/help/support/posting-guide/#composing)
 when asking for help online.
 
