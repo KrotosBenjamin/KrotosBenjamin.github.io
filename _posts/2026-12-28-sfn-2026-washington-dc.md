@@ -11,8 +11,8 @@ image:
   - /assets/images/sfn-2026/sfn-2026-nia-lab-coat.jpg
   - /assets/images/sfn-2026/sfn-2026-artechouse-team.jpg
 linkedin_caption: >-
-  🧠 One of my favorite parts of SfN this year was seeing our students share
-  their research.
+  🧠 Three posters, one big question: how does gene regulation shape the aging
+  brain and psychiatric disease?
 
   In November, members of the HEART-GeN Lab and I traveled to Washington, D.C.,
   for Neuroscience 2026, where we presented three posters and reconnected with
@@ -36,9 +36,8 @@ linkedin_caption: >-
 
   We made time to visit ARTECHOUSE and share a lab dinner, too!
 
-  I'm so proud of Sula and Nia and of how much our lab has grown. Sharing the
-  science is rewarding, but watching our trainees grow as scientists is one of
-  the best parts of being a PI.
+  I'm so proud of Sula and Nia, and grateful to be building a lab where we learn
+  from one another at every career stage.
 
   📝 Full details on the lab blog: {url}
 
@@ -71,7 +70,7 @@ College and a member of our inaugural HEART-GeN Summer Scholar cohort. PhD
 candidate Annmarie Dominguez and staff scientist Dr. Allister Suarez also joined
 us for the scientific program.
 
-![HEART-GeN Lab members attending Neuroscience 2026 in Washington, D.C.: Dr. Kynon J. M. Benjamin and O. Sula Perloff in front of Sula's poster]({{ site.url }}/assets/images/sfn-2026/sfn-2026-sula-kynon-poster.jpg)
+![HEART-GeN Lab members attending Neuroscience 2026 in Washington, D.C.: Dr. Kynon J. Benjamin and O. Sula Perloff in front of Sula's poster]({{ site.url }}/assets/images/sfn-2026/sfn-2026-sula-kynon-poster.jpg)
 
 ## Exploring How the Brain Ages
 
@@ -112,12 +111,10 @@ clocks that estimate biological age. Nia uses postmortem brain tissue from
 African American donors to examine whether schizophrenia and its genetic risk
 are associated with differences in epigenetic aging and DNA methylation.
 
-![Dr. Kynon J. M. Benjamin giving a thumbs up beside Nia Terry at her Neuroscience 2026 poster]({{ site.url }}/assets/images/sfn-2026/sfn-2026-nia-kynon-poster.jpg)
+![Dr. Kynon J. Benjamin giving a thumbs up beside Nia Terry at her Neuroscience 2026 poster]({{ site.url }}/assets/images/sfn-2026/sfn-2026-nia-kynon-poster.jpg)
 
-It has been wonderful to watch Nia develop as a researcher and share her work
-with neuroscientists from across the field. We are especially proud that she had
-another opportunity to present this project at ABRCMS in Seattle later that same
-week.
+Nia shared her work with neuroscientists from across the field, then took the
+same project to ABRCMS in Seattle later that week.
 
 ![Nia Terry smiling with hands on hips in a white lab coat on the Neuroscience 2026 poster floor]({{ site.url }}/assets/images/sfn-2026/sfn-2026-nia-lab-coat.jpg)
 
@@ -139,10 +136,9 @@ research setting are particularly meaningful.
 
 ## Looking Back
 
-We are proud of Sula and Nia, not only for sharing their scientific work but
-also for their growth as researchers. Seeing our trainees develop their own
-research questions, share their ideas, and contribute to the larger research
-program of HEART-GeN is one of the most rewarding parts of building our lab.
+Congratulations to Sula and Nia. A PhD candidate and an undergraduate presenting
+alongside their PI, each with a distinct piece of our research program, is the
+kind of lab we hope to keep building.
 
 Thank you to everyone who stopped by our posters to discuss our research, and to
 our team for making the trip such a memorable experience.
